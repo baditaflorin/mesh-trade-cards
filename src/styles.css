@@ -83,3 +83,15 @@ body,
 .tc-holdings li.is-me {
   border: 1px solid var(--mesh-accent);
 }
+
+/* The page grows with its content, so the line with "source" comes after the
+ * last thing on it and not across the middle of a long list. */
+.mesh-shell-theme,
+.mesh-app-root,
+.mesh-app-content {
+  height: auto;
+}
+.mesh-app-root {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
